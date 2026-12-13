@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-xp.svg" alt="alicepham01 - welcome to my desktop" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-xp-dark.svg"><img src="assets/banner-xp.svg" width="100%" alt="alicepham01 - welcome to my desktop"></picture>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2800&pause=900&color=FF4FB8&center=true&vCenter=true&width=640&lines=%3E+booting+alicepham01.exe+...;%3E+urban+researcher+%40+Ho+Chi+Minh+City;%3E+mapping+streets%2C+buses+%26+boats+...;%3E+connected+at+56k+%E2%9C%A6" alt="typing intro"></a>
 
@@ -10,25 +10,13 @@
 
 </div>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<br>
 
-### ✦ about_me.txt
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about.svg" width="100%" alt="about me: Pham Minh Tam (aka Alice), urban studies researcher in Ho Chi Minh City"></picture>
 
-```
-C:\> whoami
-  name ........ Pham Minh Tam (aka Alice)
-  role ........ urban studies researcher
-  based in .... Ho Chi Minh City, Vietnam
-  research .... public transport, urban networks, policy-making
-  also into ... urban planning, human mobility, governance,
-                population & land law
-  off-duty .... life adventures + photography
-  fun fact .... this page is always under construction
-```
+<br>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
-
-### ✧ projects.exe
+<img src="assets/title-projects.svg" width="100%" alt="projects.exe">
 
 | project | what it is | status |
 | :-- | :-- | :-- |
@@ -40,9 +28,9 @@ C:\> whoami
 | [**Bien Hoa Stories Map**](https://storymapbienhoa.framer.website/) | A story map about Bien Hoa city. | `upcoming` |
 | [**Child-Friendly & Safe Walking Zone**](https://map-issues.ditip.vn) | Survey map for a child-friendly, safe walking zone around Turtle Lake, HCMC. | `live` |
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<br>
 
-### ✦ publications.bib
+<img src="assets/title-publications.svg" width="100%" alt="publications.bib">
 
 <sub>selected, newest first. full list on <a href="https://minhtampham298.wixsite.com/aliceportfolio/about-7">my portfolio</a></sub>
 
@@ -53,33 +41,20 @@ C:\> whoami
 - **2024** &nbsp; Trinh, T.A., Hoang, L.N.H., & **Pham, M.T.** *Land law: Land valuation from a sustainable development perspective for Vietnam.* UEH National Scientific Conference on the 2024 Land Law.
 - **2022** &nbsp; **Pham, M.T.**, & Vu, Q.A.N. *Travel mode choice behavior in Ho Chi Minh City and smart bus shelters.* In *Reflections on the Smart City in the Fourth Industrial Revolution*, pp. 202-238.
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<br>
 
-### ✧ my_toolbox.exe
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg"><img src="assets/toolbox.svg" width="100%" alt="toolbox: Python, OSMnx, GeoPandas, Pandas, QGIS, Rhino + UNA, Space Syntax, GTFS, Jupyter, Git"></picture>
 
-<p>
-<img src="https://img.shields.io/badge/Python-7a3cff?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/OSMnx-ff4fb8?style=for-the-badge&logo=openstreetmap&logoColor=white">
-<img src="https://img.shields.io/badge/GeoPandas-33c8f0?style=for-the-badge&logoColor=white">
-<img src="https://img.shields.io/badge/Pandas-7a3cff?style=for-the-badge&logo=pandas&logoColor=white">
-<img src="https://img.shields.io/badge/QGIS-7ad600?style=for-the-badge&logo=qgis&logoColor=white">
-<img src="https://img.shields.io/badge/Rhino_+_UNA-ff8a00?style=for-the-badge&logoColor=white">
-<img src="https://img.shields.io/badge/Space_Syntax-ff4fb8?style=for-the-badge&logoColor=white">
-<img src="https://img.shields.io/badge/GTFS-33c8f0?style=for-the-badge&logoColor=white">
-<img src="https://img.shields.io/badge/Jupyter-ff8a00?style=for-the-badge&logo=jupyter&logoColor=white">
-<img src="https://img.shields.io/badge/Git-7a3cff?style=for-the-badge&logo=git&logoColor=white">
-</p>
+<br>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
-
-### ✦ latest_post.txt
+<img src="assets/title-latest-post.svg" width="100%" alt="latest_post.txt">
 
 > **[Smart, Smarter or (S)Low-tech city? (Part 1)](https://minhtampham298.wixsite.com/aliceportfolio/post/smart-smarter-or-s-low-tech-city)**
 > more on the [Urban | Cities Blog](https://minhtampham298.wixsite.com/aliceportfolio/blog)
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<br>
 
-### ✧ bookmarks.htm
+<img src="assets/title-bookmarks.svg" width="100%" alt="bookmarks.htm">
 
 <sub>free courses & books i recommend</sub>
 
@@ -90,12 +65,12 @@ C:\> whoami
 - [Open GeoData](https://bella-mir.github.io/openSpData/)
 - [Map the World](https://www.spatialintelligence.ai) by Bilawal Sidhu
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<br>
 
-### ✦ stats.dat
+<img src="assets/title-stats.svg" width="100%" alt="stats.dat">
 
 <div align="center">
-<img src="assets/contributions.svg" width="100%" alt="pink contributions chart">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions.svg" width="100%" alt="pink contributions chart"></picture>
 <br><br>
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=alicepham01&show_icons=true&hide_border=false&border_radius=12&bg_color=1a0f3d&title_color=ff4fb8&icon_color=33c8f0&text_color=f3ecff&border_color=ff4fb8" alt="GitHub stats">
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alicepham01&layout=compact&border_radius=12&bg_color=1a0f3d&title_color=ff4fb8&text_color=f3ecff&border_color=33c8f0" alt="Top languages">
@@ -103,9 +78,9 @@ C:\> whoami
 <img src="https://streak-stats.demolab.com?user=alicepham01&background=1a0f3d&border=7a3cff&ring=ff4fb8&fire=b6ff3b&currStreakNum=f3ecff&sideNums=f3ecff&currStreakLabel=33c8f0&sideLabels=33c8f0&dates=c9bcf5&border_radius=12" alt="GitHub streak">
 </div>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<br>
 
-### ✧ connect.lnk
+<img src="assets/title-connect.svg" width="100%" alt="connect.lnk">
 
 <div align="center">
 
@@ -116,9 +91,9 @@ C:\> whoami
 
 </div>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<br>
 
-### ✦ hit_counter.cgi
+<img src="assets/title-hit-counter.svg" width="100%" alt="hit_counter.cgi">
 
 <div align="center">
 

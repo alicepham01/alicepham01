@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="409" viewBox="0 0 1000 409" role="img" aria-label="about me: Pham Minh Tam (aka Alice), urban studies researcher in Ho Chi Minh City">
+<style>
+  .ui{font-family:Tahoma,Verdana,"Segoe UI",sans-serif}
+  .mono{font-family:"Courier New",Courier,monospace}
+  .tw{animation:tw 1.6s ease-in-out infinite}.d1{animation-delay:.8s}
+  @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+</style>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a4fd0"/><stop offset=".6" stop-color="#4f9cf0"/><stop offset="1" stop-color="#c4e3ff"/></linearGradient>
+  <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8be043"/><stop offset=".5" stop-color="#4fae25"/><stop offset="1" stop-color="#2a7a16"/></linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d95ff"/><stop offset=".12" stop-color="#0a5ee8"/><stop offset=".8" stop-color="#0050dc"/><stop offset="1" stop-color="#003fb8"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="drop"><feDropShadow dx="3" dy="5" stdDeviation="4" flood-color="#00205a" flood-opacity=".45"/></filter>
+</defs>
+<rect width="1000" height="409" rx="14" fill="url(#sky)"/>
+<g fill="#ffffff" filter="url(#soft)" opacity="0.85"><ellipse cx="110" cy="50" rx="90" ry="20"/><ellipse cx="860" cy="70" rx="110" ry="22"/></g>
+<path d="M0 339 Q 260 289 560 329 Q 800 354 1000 314 V395 Q1000 409 986 409 H14 Q0 409 0 395 Z" fill="url(#hill)" opacity=".75"/>
+<path d="M0 364 Q 300 304 640 354 Q 840 379 1000 349 V395 Q1000 409 986 409 H14 Q0 409 0 395 Z" fill="url(#hill)"/>
+<g filter="url(#drop)">
+  <path d="M80 24 H920 A10 10 0 0 1 930 34 V343 H70 V34 A10 10 0 0 1 80 24 Z" fill="#0a5ee8"/>
+  <rect x="74" y="54" width="852" height="285" fill="#ece9d8"/>
+</g>
+<path d="M80 24 H920 A10 10 0 0 1 930 34 V54 H70 V34 A10 10 0 0 1 80 24 Z" fill="url(#bar)"/>
+<rect x="82" y="32" width="16" height="14" rx="2" fill="#fff" stroke="#9cc3ff"/><rect x="82" y="32" width="16" height="4" fill="#ff4fb8"/>
+<text x="106" y="45" class="ui" font-size="14" font-weight="bold" fill="#fff" stroke="#00267a" stroke-width=".6">about_me.txt - Notepad</text>
+<g stroke="#fff" stroke-width="1.5">
+  <rect x="854" y="29" width="20" height="20" rx="3" fill="#2a6cf0"/><path d="M859 43 h9"/>
+  <rect x="878" y="29" width="20" height="20" rx="3" fill="#2a6cf0"/><rect x="883" y="34" width="10" height="9" fill="none"/>
+  <rect x="902" y="29" width="20" height="20" rx="3" fill="#e0442b"/><path d="M907 34 l10 10 M917 34 l-10 10" stroke-width="2.2"/>
+</g>
+<rect x="82" y="64" width="836" height="267" fill="#ffffff" stroke="#7f9db9"/>
+<text x="102" y="94" class="mono" font-size="19" font-weight="bold" fill="#b0127a">C:\&gt; whoami<tspan class="tw" fill="#1a1a4a">_</tspan></text>
+<text x="122" y="121" class="mono" font-size="18"><tspan fill="#b0127a">name ........</tspan><tspan x="292" fill="#1a1a4a">Pham Minh Tam (aka Alice)</tspan></text>
+<text x="122" y="148" class="mono" font-size="18"><tspan fill="#b0127a">role ........</tspan><tspan x="292" fill="#1a1a4a">urban studies researcher</tspan></text>
+<text x="122" y="175" class="mono" font-size="18"><tspan fill="#b0127a">based in ....</tspan><tspan x="292" fill="#1a1a4a">Ho Chi Minh City, Vietnam</tspan></text>
+<text x="122" y="202" class="mono" font-size="18"><tspan fill="#b0127a">research ....</tspan><tspan x="292" fill="#1a1a4a">public transport, urban networks, policy-making</tspan></text>
+<text x="122" y="229" class="mono" font-size="18"><tspan fill="#b0127a">also into ...</tspan><tspan x="292" fill="#1a1a4a">urban planning, human mobility, governance,</tspan></text>
+<text x="122" y="256" class="mono" font-size="18"><tspan fill="#b0127a"></tspan><tspan x="292" fill="#1a1a4a">population &amp; land law</tspan></text>
+<text x="122" y="283" class="mono" font-size="18"><tspan fill="#b0127a">off-duty ....</tspan><tspan x="292" fill="#1a1a4a">life adventures + photography</tspan></text>
+<text x="122" y="310" class="mono" font-size="18"><tspan fill="#b0127a">fun fact ....</tspan><tspan x="292" fill="#1a1a4a">this page is always under construction</tspan></text>
+<text x="878" y="104" class="ui tw" font-size="26" fill="#ff4fb8">&#10022;</text>
+</svg>

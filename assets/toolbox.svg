@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="276" viewBox="0 0 1000 276" role="img" aria-label="toolbox: Python, OSMnx, GeoPandas, Pandas, QGIS, Rhino + UNA, Space Syntax, GTFS, Jupyter, Git">
+<style>
+  .ui{font-family:Tahoma,Verdana,"Segoe UI",sans-serif}
+  .mono{font-family:"Courier New",Courier,monospace}
+  .tw{animation:tw 1.6s ease-in-out infinite}.d1{animation-delay:.8s}
+  @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+</style>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a4fd0"/><stop offset=".6" stop-color="#4f9cf0"/><stop offset="1" stop-color="#c4e3ff"/></linearGradient>
+  <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8be043"/><stop offset=".5" stop-color="#4fae25"/><stop offset="1" stop-color="#2a7a16"/></linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d95ff"/><stop offset=".12" stop-color="#0a5ee8"/><stop offset=".8" stop-color="#0050dc"/><stop offset="1" stop-color="#003fb8"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="drop"><feDropShadow dx="3" dy="5" stdDeviation="4" flood-color="#00205a" flood-opacity=".45"/></filter>
+</defs>
+<rect width="1000" height="276" rx="14" fill="url(#sky)"/>
+<g fill="#ffffff" filter="url(#soft)" opacity="0.85"><ellipse cx="110" cy="50" rx="90" ry="20"/><ellipse cx="860" cy="70" rx="110" ry="22"/></g>
+<path d="M0 206 Q 260 156 560 196 Q 800 221 1000 181 V262 Q1000 276 986 276 H14 Q0 276 0 262 Z" fill="url(#hill)" opacity=".75"/>
+<path d="M0 231 Q 300 171 640 221 Q 840 246 1000 216 V262 Q1000 276 986 276 H14 Q0 276 0 262 Z" fill="url(#hill)"/>
+<g filter="url(#drop)">
+  <path d="M80 24 H920 A10 10 0 0 1 930 34 V210 H70 V34 A10 10 0 0 1 80 24 Z" fill="#0a5ee8"/>
+  <rect x="74" y="54" width="852" height="152" fill="#ece9d8"/>
+</g>
+<path d="M80 24 H920 A10 10 0 0 1 930 34 V54 H70 V34 A10 10 0 0 1 80 24 Z" fill="url(#bar)"/>
+<rect x="82" y="32" width="16" height="14" rx="2" fill="#fff" stroke="#9cc3ff"/><rect x="82" y="32" width="16" height="4" fill="#ff4fb8"/>
+<text x="106" y="45" class="ui" font-size="14" font-weight="bold" fill="#fff" stroke="#00267a" stroke-width=".6">my_toolbox.exe</text>
+<g stroke="#fff" stroke-width="1.5">
+  <rect x="854" y="29" width="20" height="20" rx="3" fill="#2a6cf0"/><path d="M859 43 h9"/>
+  <rect x="878" y="29" width="20" height="20" rx="3" fill="#2a6cf0"/><rect x="883" y="34" width="10" height="9" fill="none"/>
+  <rect x="902" y="29" width="20" height="20" rx="3" fill="#e0442b"/><path d="M907 34 l10 10 M917 34 l-10 10" stroke-width="2.2"/>
+</g>
+<rect x="82" y="64" width="836" height="134" fill="#ffffff" stroke="#7f9db9"/>
+<rect x="110" y="84" width="103" height="40" rx="20" fill="#7a3cff" stroke="#fff" stroke-width="2"/><rect x="118" y="88" width="87" height="14" rx="8" fill="#fff" opacity=".35"/><text x="161.5" y="110" text-anchor="middle" class="ui" font-size="16" font-weight="bold" fill="#fff" stroke="#0004" stroke-width=".8">Python</text>
+<rect x="227" y="84" width="92" height="40" rx="20" fill="#ff4fb8" stroke="#fff" stroke-width="2"/><rect x="235" y="88" width="76" height="14" rx="8" fill="#fff" opacity=".35"/><text x="273.0" y="110" text-anchor="middle" class="ui" font-size="16" font-weight="bold" fill="#fff" stroke="#0004" stroke-width=".8">OSMnx</text>
+<rect x="333" y="84" width="134" height="40" rx="20" fill="#33c8f0" stroke="#fff" stroke-width="2"/><rect x="341" y="88" width="118" height="14" rx="8" fill="#fff" opacity=".35"/><text x="400.0" y="110" text-anchor="middle" class="ui" font-size="16" font-weight="bold" fill="#fff" stroke="#0004" stroke-width=".8">GeoPandas</text>
+<rect x="481" y="84" width="103" height="40" rx="20" fill="#7ad600" stroke="#fff" stroke-width="2"/><rect x="489" y="88" width="87" height="14" rx="8" fill="#fff" opacity=".35"/><text x="532.5" y="110" text-anchor="middle" class="ui" font-size="16" font-weight="bold" fill="#fff" stroke="#0004" stroke-width=".8">Pandas</text>
+<rect x="598" y="84" width="82" height="40" rx="20" fill="#ff8a00" stroke="#fff" stroke-width="2"/><rect x="606" y="88" width="66" height="14" rx="8" fill="#fff" opacity=".35"/><text x="639.0" y="110" text-anchor="middle" class="ui" font-size="16" font-weight="bold" fill="#fff" stroke="#0004" stroke-width=".8">QGIS</text>
+<rect x="694" y="84" width="155" height="40" rx="20" fill="#7a3cff" stroke="#fff" stroke-width="2"/><rect x="702" y="88" width="139" height="14" rx="8" fill="#fff" opacity=".35"/><text x="771.5" y="110" text-anchor="middle" class="ui" font-size="16" font-weight="bold" fill="#fff" stroke="#0004" stroke-width=".8">Rhino + UNA</text>
+<rect x="110" y="138" width="166" height="40" rx="20" fill="#ff4fb8" stroke="#fff" stroke-width="2"/><rect x="118" y="142" width="150" height="14" rx="8" fill="#fff" opacity=".35"/><text x="193.0" y="164" text-anchor="middle" class="ui" font-size="16" font-weight="bold" fill="#fff" stroke="#0004" stroke-width=".8">Space Syntax</text>
+<rect x="290" y="138" width="82" height="40" rx="20" fill="#33c8f0" stroke="#fff" stroke-width="2"/><rect x="298" y="142" width="66" height="14" rx="8" fill="#fff" opacity=".35"/><text x="331.0" y="164" text-anchor="middle" class="ui" font-size="16" font-weight="bold" fill="#fff" stroke="#0004" stroke-width=".8">GTFS</text>
+<rect x="386" y="138" width="113" height="40" rx="20" fill="#7ad600" stroke="#fff" stroke-width="2"/><rect x="394" y="142" width="97" height="14" rx="8" fill="#fff" opacity=".35"/><text x="442.5" y="164" text-anchor="middle" class="ui" font-size="16" font-weight="bold" fill="#fff" stroke="#0004" stroke-width=".8">Jupyter</text>
+<rect x="513" y="138" width="71" height="40" rx="20" fill="#ff8a00" stroke="#fff" stroke-width="2"/><rect x="521" y="142" width="55" height="14" rx="8" fill="#fff" opacity=".35"/><text x="548.5" y="164" text-anchor="middle" class="ui" font-size="16" font-weight="bold" fill="#fff" stroke="#0004" stroke-width=".8">Git</text>
+</svg>

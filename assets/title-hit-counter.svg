@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="40" viewBox="0 0 1000 40" role="img" aria-label="hit_counter.cgi">
+<style>
+  .ui{font-family:Tahoma,Verdana,"Segoe UI",sans-serif}
+  .mono{font-family:"Courier New",Courier,monospace}
+  .tw{animation:tw 1.6s ease-in-out infinite}.d1{animation-delay:.8s}
+  @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+</style>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a4fd0"/><stop offset=".6" stop-color="#4f9cf0"/><stop offset="1" stop-color="#c4e3ff"/></linearGradient>
+  <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8be043"/><stop offset=".5" stop-color="#4fae25"/><stop offset="1" stop-color="#2a7a16"/></linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d95ff"/><stop offset=".12" stop-color="#0a5ee8"/><stop offset=".8" stop-color="#0050dc"/><stop offset="1" stop-color="#003fb8"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="drop"><feDropShadow dx="3" dy="5" stdDeviation="4" flood-color="#00205a" flood-opacity=".45"/></filter>
+</defs>
+<path d="M10 4 H990 A10 10 0 0 1 1000 14 V40 H0 V14 A10 10 0 0 1 10 4 Z" fill="url(#bar)"/>
+<rect x="12" y="14" width="16" height="14" rx="2" fill="#fff" stroke="#9cc3ff"/><rect x="12" y="14" width="16" height="4" fill="#ff4fb8"/>
+<text x="38" y="27" class="ui" font-size="15" font-weight="bold" fill="#fff" stroke="#00267a" stroke-width=".6">hit_counter.cgi</text>
+<text x="890" y="29" class="ui tw" font-size="18" fill="#ffc6ef">&#10022;</text>
+<g stroke="#fff" stroke-width="1.5">
+  <rect x="924" y="11" width="20" height="20" rx="3" fill="#2a6cf0"/><path d="M929 25 h9"/>
+  <rect x="948" y="11" width="20" height="20" rx="3" fill="#2a6cf0"/><rect x="953" y="16" width="10" height="9" fill="none"/>
+  <rect x="972" y="11" width="20" height="20" rx="3" fill="#e0442b"/><path d="M977 16 l10 10 M987 16 l-10 10" stroke-width="2.2"/>
+</g>
+</svg>

@@ -105,6 +105,23 @@ def draw(data):
 '''
 
 
+# Colour swaps that turn the day chart into the night one (dark-mode visitors)
+NIGHT = {
+    '"#ffc6ef"/><stop offset=".35" stop-color="#d9c8ff"/>': '"#2a0f5e"/><stop offset=".35" stop-color="#1b1450"/>',
+    '"#b8f3ff"/><stop offset="1" stop-color="#ffd9f0"/>': '"#0b2a5e"/><stop offset="1" stop-color="#3a1450"/>',
+    'fill="#3b2a8a"': 'fill="#f3ecff"',
+    'fill="#4a3d80"': 'fill="#c9bcf5"',
+    'fill="#7a3cff">': 'fill="#ff9fd6">',
+    'fill="#ffffffaa"': 'fill="#ffffff1f"',
+    'stroke="#fff" stroke-width="4"': 'stroke="#6b4fc7" stroke-width="4"',
+}
+
+
 if __name__ == "__main__":
-    OUT.write_text(draw(fetch(USER)), encoding="utf-8")
-    print(f"wrote {OUT}")
+    day = draw(fetch(USER))
+    night = day
+    for a, b in NIGHT.items():
+        night = night.replace(a, b)
+    OUT.write_text(day, encoding="utf-8")
+    OUT.with_name("contributions-dark.svg").write_text(night, encoding="utf-8")
+    print(f"wrote {OUT} and contributions-dark.svg")

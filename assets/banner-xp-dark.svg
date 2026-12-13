@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="alicepham01 - welcome to my desktop">
+  <style>
+    .ui{font-family:Tahoma,Verdana,"Segoe UI",sans-serif}
+    .mono{font-family:"Courier New",Courier,monospace}
+    .big{font-family:"Arial Black","Arial Bold",Impact,sans-serif;font-weight:900}
+    .tw{animation:tw 1.6s ease-in-out infinite}.d1{animation-delay:.5s}.d2{animation-delay:1s}
+    @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+    .run{animation:run 16s linear infinite}
+    @keyframes run{from{transform:translateX(0)}to{transform:translateX(-1400px)}}
+    .drift{animation:drift 30s linear infinite}
+    @keyframes drift{from{transform:translateX(-60px)}to{transform:translateX(60px)}}
+    .shine{animation:sh 3.5s ease-in-out infinite}
+    @keyframes sh{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1100px)}}
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030a26"/><stop offset=".55" stop-color="#13286a"/><stop offset="1" stop-color="#3a2a6e"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f6e22"/><stop offset=".5" stop-color="#1c4a14"/><stop offset="1" stop-color="#0d2a09"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24561a"/><stop offset="1" stop-color="#0f2f0b"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d95ff"/><stop offset=".12" stop-color="#0a5ee8"/><stop offset=".8" stop-color="#0050dc"/><stop offset="1" stop-color="#003fb8"/>
+    </linearGradient>
+    <linearGradient id="task" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f8cf3"/><stop offset=".15" stop-color="#245edb"/><stop offset=".9" stop-color="#1f53c8"/><stop offset="1" stop-color="#1941a5"/>
+    </linearGradient>
+    <linearGradient id="start" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fcf5a"/><stop offset=".2" stop-color="#3c9b2c"/><stop offset=".85" stop-color="#2f8a22"/><stop offset="1" stop-color="#1f6b16"/>
+    </linearGradient>
+    <linearGradient id="tray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1ea0f5"/><stop offset="1" stop-color="#0d7fd8"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".38" stop-color="#ffc6ef"/>
+      <stop offset=".5" stop-color="#b0127a"/><stop offset=".54" stop-color="#ffffff"/>
+      <stop offset=".8" stop-color="#ff9fd6"/><stop offset="1" stop-color="#fff0fa"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="drop"><feDropShadow dx="3" dy="5" stdDeviation="4" flood-color="#00205a" flood-opacity=".45"/></filter>
+    <clipPath id="txt"><text x="500" y="152" text-anchor="middle" font-size="70" class="big">alicepham01</text></clipPath>
+    <clipPath id="tick"><rect x="128" y="300" width="752" height="40"/></clipPath>
+  </defs>
+
+  <!-- desktop -->
+  <rect width="1000" height="300" fill="url(#sky)"/>
+  <g class="drift" fill="#8fa3d9" filter="url(#soft)" opacity=".35">
+    <ellipse cx="120" cy="60" rx="90" ry="22"/><ellipse cx="170" cy="48" rx="60" ry="20"/>
+    <ellipse cx="880" cy="80" rx="110" ry="24"/><ellipse cx="820" cy="66" rx="60" ry="18"/>
+    <ellipse cx="560" cy="30" rx="80" ry="14"/>
+  </g>
+  <path d="M0 230 Q 260 175 560 215 Q 800 245 1000 205 V300 H0 Z" fill="url(#hill2)"/>
+  <path d="M0 255 Q 300 190 640 240 Q 840 268 1000 240 V300 H0 Z" fill="url(#hill)"/>
+
+  <circle cx="60" cy="30" r="1.6" fill="#fff" class="tw"/><circle cx="240" cy="20" r="1.6" fill="#fff" class="tw d1"/><circle cx="330" cy="70" r="1.6" fill="#fff" class="tw"/><circle cx="620" cy="18" r="1.6" fill="#fff" class="tw d1"/><circle cx="700" cy="60" r="1.6" fill="#fff" class="tw"/><circle cx="900" cy="30" r="1.6" fill="#fff" class="tw d1"/><circle cx="960" cy="100" r="1.6" fill="#fff" class="tw"/><circle cx="120" cy="190" r="1.6" fill="#fff" class="tw d1"/><circle cx="880" cy="190" r="1.6" fill="#fff" class="tw"/><circle cx="940" cy="40" r="16" fill="#fff6c9"/>
+  <!-- desktop icons -->
+  <g class="ui" font-size="12" fill="#fff" text-anchor="middle" style="text-shadow:1px 1px 1px #000">
+    <path d="M28 40 h14 l5 6 h21 v28 h-40 Z" fill="#f6c945" stroke="#b8860b"/>
+    <path d="M28 52 h40 v22 h-40 Z" fill="#ffd966" stroke="#b8860b"/>
+    <text x="48" y="92" stroke="#00000088" stroke-width="2" paint-order="stroke">projects</text>
+    <path d="M48 150 c-14 -12 -22 -18 -22 -27 a10 10 0 0 1 22 -3 a10 10 0 0 1 22 3 c0 9 -8 15 -22 27 Z" fill="#ff4fb8" stroke="#fff" stroke-width="2"/>
+    <text x="48" y="170" stroke="#00000088" stroke-width="2" paint-order="stroke">guestbook</text>
+    <rect x="926" y="120" width="44" height="34" rx="3" fill="#e9f2ff" stroke="#355c9c"/>
+    <path d="M932 146 l10 -12 l8 8 l6 -6 l8 10 Z" fill="#4fae25"/><circle cx="958" cy="129" r="4" fill="#ffd400"/>
+    <text x="948" y="172" stroke="#00000088" stroke-width="2" paint-order="stroke">my_maps</text>
+  </g>
+
+  <!-- window -->
+  <g filter="url(#drop)">
+    <path d="M168 24 H832 A10 10 0 0 1 842 34 V250 H158 V34 A10 10 0 0 1 168 24 Z" fill="#0a5ee8"/>
+    <rect x="162" y="54" width="676" height="192" fill="#ece9d8"/>
+  </g>
+  <path d="M168 24 H832 A10 10 0 0 1 842 34 V54 H158 V34 A10 10 0 0 1 168 24 Z" fill="url(#bar)"/>
+  <rect x="170" y="32" width="16" height="14" rx="2" fill="#fff" stroke="#9cc3ff"/><rect x="170" y="32" width="16" height="4" fill="#ff4fb8"/>
+  <text x="194" y="45" class="ui" font-size="14" font-weight="bold" fill="#fff" stroke="#00267a" stroke-width=".6">welcome.exe - alicepham01's desktop</text>
+  <g stroke="#fff" stroke-width="1.5">
+    <rect x="762" y="30" width="20" height="20" rx="3" fill="#2a6cf0"/><path d="M767 44 h9"/>
+    <rect x="786" y="30" width="20" height="20" rx="3" fill="#2a6cf0"/><rect x="791" y="35" width="10" height="9" fill="none"/>
+    <rect x="810" y="30" width="20" height="20" rx="3" fill="#e0442b"/><path d="M815 35 l10 10 M825 35 l-10 10" stroke-width="2.2"/>
+  </g>
+  <rect x="174" y="64" width="652" height="170" fill="#fff" stroke="#7f9db9"/>
+
+  <!-- name -->
+  <text x="504" y="157" text-anchor="middle" font-size="70" class="big" fill="#33c8f0">alicepham01</text>
+  <text x="500" y="152" text-anchor="middle" font-size="70" class="big" fill="url(#chrome)" stroke="#7a1056" stroke-width="2.5">alicepham01</text>
+  <g clip-path="url(#txt)"><rect class="shine" x="0" y="80" width="120" height="100" fill="url(#glint)" transform="skewX(-20)"/></g>
+  <text x="500" y="192" text-anchor="middle" class="mono" font-size="17" fill="#1a3a8a">~*~ urban researcher @ ho chi minh city ~*~</text>
+  <g class="big" font-size="26">
+    <text x="196" y="104" class="tw" fill="#ff4fb8">&#10022;</text>
+    <text x="786" y="112" class="tw d1" fill="#33c8f0">&#10022;</text>
+    <text x="214" y="216" class="tw d2" fill="#7ad600">&#10023;</text>
+    <text x="770" y="216" class="tw" fill="#ff4fb8">&#10023;</text>
+  </g>
+
+  <!-- taskbar -->
+  <rect y="300" width="1000" height="40" fill="url(#task)"/>
+  <path d="M0 300 H104 Q124 300 124 320 Q124 340 104 340 H0 Z" fill="url(#start)"/>
+  <circle cx="22" cy="320" r="10" fill="#fff" opacity=".9"/>
+  <path d="M17 315 h4.5 v4.5 h-4.5Z" fill="#ff4fb8"/><path d="M22.5 315 h4.5 v4.5 h-4.5Z" fill="#7ad600"/>
+  <path d="M17 320.5 h4.5 v4.5 h-4.5Z" fill="#33c8f0"/><path d="M22.5 320.5 h4.5 v4.5 h-4.5Z" fill="#ffd400"/>
+  <text x="40" y="328" class="ui" font-size="21" font-style="italic" font-weight="bold" fill="#fff" stroke="#1b4d12" stroke-width=".8">start</text>
+  <g clip-path="url(#tick)">
+    <g class="run mono" font-size="17" fill="#fff">
+      <text x="140" y="326" textLength="1360">&#9733; now loading: travel mode choice ... &#9733; streets, buses &amp; khlong boats &#9733; sign my guestbook &#9733; best viewed in 1024x768 &#9733; thx 4 visiting &#160;&#160;&#160;</text>
+      <text x="1540" y="326" textLength="1360">&#9733; now loading: travel mode choice ... &#9733; streets, buses &amp; khlong boats &#9733; sign my guestbook &#9733; best viewed in 1024x768 &#9733; thx 4 visiting &#160;&#160;&#160;</text>
+    </g>
+  </g>
+  <rect x="888" y="300" width="112" height="40" fill="url(#tray)"/>
+  <path d="M888 300 V340" stroke="#0a4fa8" stroke-width="2"/>
+  <path d="M902 314 c-4 -4 -9 0 -5 5 l5 5 l5 -5 c4 -5 -1 -9 -5 -5 Z" fill="#ff4fb8"/>
+  <text x="920" y="326" class="ui" font-size="14" fill="#fff">Y2K &#9679; 56k</text>
+</svg>
