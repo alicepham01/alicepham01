@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="alicepham01 - welcome to my homepage" width="100%">
+<img src="assets/banner-xp.svg" alt="alicepham01 - welcome to my desktop" width="100%">
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2800&pause=900&color=FF4FB8&center=true&vCenter=true&width=640&lines=%3E+booting+alicepham01.exe+...;%3E+urban+researcher+%40+Ho+Chi+Minh+City;%3E+mapping+streets%2C+buses+%26+boats+...;%3E+connected+at+56k+%E2%9C%A6" alt="typing intro"></a>
 
