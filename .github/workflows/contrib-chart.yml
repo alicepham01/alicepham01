@@ -1,0 +1,25 @@
+name: Update pink contributions chart
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # every day at 00:00 UTC (07:00 in Vietnam)
+  workflow_dispatch:       # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/contrib_chart.py alicepham01
+      - name: Commit the chart if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898733+github-actions[bot]@users.noreply.github.com"
+          git add assets/contributions.svg
+          git diff --cached --quiet || (git commit -m "Update contributions chart" && git push)

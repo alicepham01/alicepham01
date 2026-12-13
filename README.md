@@ -10,7 +10,7 @@
 
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ### ✦ about_me.txt
 
@@ -26,6 +26,8 @@ C:\> whoami
   fun fact .... this page is always under construction
 ```
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ### ✧ projects.exe
 
 | project | what it is | status |
@@ -38,6 +40,8 @@ C:\> whoami
 | [**Bien Hoa Stories Map**](https://storymapbienhoa.framer.website/) | A story map about Bien Hoa city. | `upcoming` |
 | [**Child-Friendly & Safe Walking Zone**](https://map-issues.ditip.vn) | Survey map for a child-friendly, safe walking zone around Turtle Lake, HCMC. | `live` |
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ### ✦ publications.bib
 
 <sub>selected, newest first. full list on <a href="https://minhtampham298.wixsite.com/aliceportfolio/about-7">my portfolio</a></sub>
@@ -48,6 +52,8 @@ C:\> whoami
 - **2024** &nbsp; **Pham, T.M.**, & Vu, N.Q.A. *Green economy and urbanization: A case study of Bien Hoa city.* 10th SUD Annual International Conference, Vietnamese-German University.
 - **2024** &nbsp; Trinh, T.A., Hoang, L.N.H., & **Pham, M.T.** *Land law: Land valuation from a sustainable development perspective for Vietnam.* UEH National Scientific Conference on the 2024 Land Law.
 - **2022** &nbsp; **Pham, M.T.**, & Vu, Q.A.N. *Travel mode choice behavior in Ho Chi Minh City and smart bus shelters.* In *Reflections on the Smart City in the Fourth Industrial Revolution*, pp. 202-238.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ### ✧ my_toolbox.exe
 
@@ -64,10 +70,14 @@ C:\> whoami
 <img src="https://img.shields.io/badge/Git-7a3cff?style=for-the-badge&logo=git&logoColor=white">
 </p>
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ### ✦ latest_post.txt
 
 > **[Smart, Smarter or (S)Low-tech city? (Part 1)](https://minhtampham298.wixsite.com/aliceportfolio/post/smart-smarter-or-s-low-tech-city)**
 > more on the [Urban | Cities Blog](https://minhtampham298.wixsite.com/aliceportfolio/blog)
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ### ✧ bookmarks.htm
 
@@ -80,14 +90,20 @@ C:\> whoami
 - [Open GeoData](https://bella-mir.github.io/openSpData/)
 - [Map the World](https://www.spatialintelligence.ai) by Bilawal Sidhu
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ### ✦ stats.dat
 
 <div align="center">
+<img src="assets/contributions.svg" width="100%" alt="pink contributions chart">
+<br><br>
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=alicepham01&show_icons=true&hide_border=false&border_radius=12&bg_color=1a0f3d&title_color=ff4fb8&icon_color=33c8f0&text_color=f3ecff&border_color=ff4fb8" alt="GitHub stats">
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alicepham01&layout=compact&border_radius=12&bg_color=1a0f3d&title_color=ff4fb8&text_color=f3ecff&border_color=33c8f0" alt="Top languages">
 <br>
 <img src="https://streak-stats.demolab.com?user=alicepham01&background=1a0f3d&border=7a3cff&ring=ff4fb8&fire=b6ff3b&currStreakNum=f3ecff&sideNums=f3ecff&currStreakLabel=33c8f0&sideLabels=33c8f0&dates=c9bcf5&border_radius=12" alt="GitHub streak">
 </div>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ### ✧ connect.lnk
 
@@ -99,6 +115,8 @@ C:\> whoami
 <a href="https://linktr.ee/minhtam01"><img src="https://img.shields.io/badge/Linktree-all_my_links-b6ff3b?style=for-the-badge&logo=linktree&logoColor=1a0f3d&labelColor=1a0f3d"></a>
 
 </div>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ### ✦ hit_counter.cgi
 
@@ -112,7 +130,7 @@ you are visitor number
 
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <div align="center">
 
