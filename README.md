@@ -64,6 +64,7 @@
 - [Free e-courses in urban mobility](https://urbanmobilitycourses.eu/courses/)
 - [Open GeoData](https://bella-mir.github.io/openSpData/)
 - [Map the World](https://www.spatialintelligence.ai) by Bilawal Sidhu
+- [Satellite Image Time Series Analysis on Earth Observation Data Cubes](https://e-sensing.github.io/sitsbook/)
 
 <br>
 
