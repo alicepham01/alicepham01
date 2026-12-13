@@ -59,7 +59,7 @@
 <sub>free courses & books i recommend</sub>
 
 - [GIS-curriculum](https://school-of-data.github.io/GIS-curriculum/) by School of Data
-- [Geographic Data Science with Python](https://geographicdata.science/book/intro.html)
+- [Geographic Data Science with Python](https://geographicdata.science/book)
 - [Advanced QGIS (Full Course)](https://courses.spatialthoughts.com/advanced-qgis#introduction) by Spatial Thoughts
 - [Free e-courses in urban mobility](https://urbanmobilitycourses.eu/courses/)
 - [Open GeoData](https://bella-mir.github.io/openSpData/)
